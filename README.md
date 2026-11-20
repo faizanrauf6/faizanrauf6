@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Faizan Rauf 👋
 
-**Senior Software and AI/ML Engineer | Solution Architecture | Cloud Systems**
+**Senior Software and AI Engineer | Solution Architecture | Cloud Systems**
 
 Lahore, Pakistan · 7+ years of software engineering experience
 
@@ -8,9 +8,9 @@ Lahore, Pakistan · 7+ years of software engineering experience
 
 ## About
 
-I’m a Senior Software and AI/ML Engineer designing distributed systems, AI-powered automation, and cloud infrastructure across FinTech, healthcare, e-commerce, and IoT. My work connects business requirements with practical technical architecture, from API contracts and data flows to deployment, observability, and reliability.
+I’m a Senior Software and AI Engineer designing distributed systems, AI-powered automation, and cloud infrastructure across FinTech, healthcare, e-commerce, and IoT. My work connects business requirements with practical technical architecture, from API contracts and data flows to deployment, observability, and reliability.
 
-At **PureLogics**, I work as a **Senior Software and AI/ML Engineer**, building applications with Next.js, NestJS, TypeScript, and Python. My AI work includes enterprise retrieval-augmented generation (RAG), Anthropic API integrations, Model Context Protocol (MCP), and multi-agent workflows. I also support delivery through AWS, Docker, and CI/CD, and mentor engineers through technical guidance and code reviews.
+At **PureLogics**, I work as a **Senior Software and AI Engineer**, building applications with Next.js, NestJS, TypeScript, and Python. My AI work includes enterprise retrieval-augmented generation (RAG), Anthropic API integrations, Model Context Protocol (MCP), and multi-agent workflows. I also support delivery through AWS, Docker, and CI/CD, and mentor engineers through technical guidance and code reviews.
 
 My project experience includes **HelloCustom's** multi-tenant integrations across five partner APIs plus Shopify, **NurseBrain's** read-only FHIR access to Epic and Cerner, **WebShield AI's** explainable phishing analysis, **SpeakShift's** real-time transcription and translation, and **Save Energy Systems'** cloud-to-device HVAC communication. Previously, I led full-stack and DevOps work at **Mahir Company** and built data automation workflows at **NielsenIQ**.
 
@@ -30,9 +30,9 @@ I enjoy turning complex integration problems into maintainable systems and shari
 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat) ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 
-### AI/ML & Data
+### AI & Data
 
-![Generative AI](https://img.shields.io/badge/Generative_AI-6D28D9?style=flat) ![LLMs](https://img.shields.io/badge/Large_Language_Models-6D28D9?style=flat) ![AI Agents](https://img.shields.io/badge/AI_Agents-6D28D9?style=flat) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-6D28D9?style=flat) ![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?style=flat&logo=anthropic&logoColor=white) ![RAG](https://img.shields.io/badge/Enterprise_RAG-6D28D9?style=flat) ![MCP](https://img.shields.io/badge/Model_Context_Protocol-6D28D9?style=flat) ![AI Agents](https://img.shields.io/badge/Multi--Agent_Systems-6D28D9?style=flat) ![Vector Databases](https://img.shields.io/badge/Vector_Databases-6D28D9?style=flat) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![LLMs](https://img.shields.io/badge/Large_Language_Models-6D28D9?style=flat) ![AI Agents](https://img.shields.io/badge/AI_Agents-6D28D9?style=flat) ![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?style=flat&logo=anthropic&logoColor=white) ![RAG](https://img.shields.io/badge/Enterprise_RAG-6D28D9?style=flat) ![MCP](https://img.shields.io/badge/Model_Context_Protocol-6D28D9?style=flat) ![AI Agents](https://img.shields.io/badge/Multi--Agent_Systems-6D28D9?style=flat) ![Vector Databases](https://img.shields.io/badge/Vector_Databases-6D28D9?style=flat) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 
 ### Cloud & DevOps
 
