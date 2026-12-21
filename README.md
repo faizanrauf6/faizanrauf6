@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Faizan Rauf 👋
 
-**Senior Software and AI/ML Engineer | Solution Architecture | Cloud Systems**
+**Senior Software & AI/ML Engineer | Forward Deployed Engineer (FDE) | Enterprise AI & Cloud Solutions**
 
 Lahore, Pakistan · 7+ years of software engineering experience
 
@@ -8,11 +8,13 @@ Lahore, Pakistan · 7+ years of software engineering experience
 
 ## About
 
-I’m a Senior Software and AI/ML Engineer designing distributed systems, AI-powered automation, and cloud infrastructure across FinTech, healthcare, e-commerce, and IoT. My work connects business requirements with practical technical architecture, from API contracts and data flows to deployment, observability, and reliability.
+I’m a Senior Software and AI/ML Engineer with **7+ years of experience** across FinTech, healthcare, e-commerce, and IoT. My focus spans forward deployed engineering, solution architecture, and end-to-end enterprise AI and cloud solutions. I translate business requirements into API-first designs, event-driven microservices, and multi-tenant integrations.
 
-At **PureLogics**, I work as a **Senior Software and AI/ML Engineer**, building applications with Next.js, React.js, NestJS, TypeScript, and Python. My AI/ML work includes enterprise retrieval-augmented generation (RAG), Anthropic API integrations, Model Context Protocol (MCP), multi-agent workflows, and Python data-processing and machine learning pipelines. I also support delivery through AWS, Azure, Docker, and CI/CD, and mentor engineers through technical guidance and code reviews.
+My AI/ML work includes machine learning models, predictive analytics, generative AI applications, LLM integrations, enterprise retrieval-augmented generation (RAG), intelligent document processing, AI agents, Model Context Protocol (MCP), and multi-agent orchestration. I build frontends with Next.js, React.js, and AngularJS, and backends with Node.js, NestJS, Python, C#, .NET, Java, and PHP, including Laravel. I deploy on **AWS and Azure** with Docker and CI/CD.
 
-My project experience includes **HelloCustom's** multi-tenant integrations across five partner APIs plus Shopify, **NurseBrain's** read-only FHIR access to Epic and Cerner, **WebShield AI's** explainable ML-based phishing analysis, **SpeakShift's** real-time transcription and translation, and **Save Energy Systems'** cloud-to-device HVAC communication. Previously, I led full-stack and DevOps work at **Mahir Company** and built data automation workflows at **NielsenIQ**.
+At **PureLogics**, I work as a **Senior Software and AI/ML Engineer**, building distributed applications and AI orchestration workflows while mentoring engineers through technical guidance and code reviews. I developed the **PureLogics AI Chatbot** for internal teams and clients, with document upload, indexing, semantic search, and conversational question answering grounded in relevant organizational documents.
+
+My project experience also includes **HelloCustom's** multi-tenant integrations across five partner APIs plus Shopify, **NurseBrain's** read-only FHIR access to Epic and Cerner, **WebShield AI's** explainable ML-based phishing analysis, **SpeakShift's** real-time transcription and translation, and **Save Energy Systems'** cloud-to-device HVAC communication. Previously, I led full-stack and DevOps work at **Mahir Company** and built data automation workflows at **NielsenIQ**.
 
 I enjoy turning complex integration problems into maintainable systems and sharing what I learn through practical tools and technical articles.
 
@@ -24,15 +26,15 @@ I enjoy turning complex integration problems into maintainable systems and shari
 
 ### Frontend & Frameworks
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![AngularJS](https://img.shields.io/badge/AngularJS-DD0031?style=flat&logo=angular&logoColor=white)
 
 ### Backend & APIs
 
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat) ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat&logo=dotnet&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat) ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat&logo=dotnet&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 
 ### AI / ML / LLM Engineering
 
-![LLMs](https://img.shields.io/badge/Large_Language_Models-6D28D9?style=flat) ![AI Agents](https://img.shields.io/badge/AI_Agents-6D28D9?style=flat) ![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?style=flat&logo=anthropic&logoColor=white) ![RAG](https://img.shields.io/badge/Enterprise_RAG-6D28D9?style=flat) ![MCP](https://img.shields.io/badge/Model_Context_Protocol-6D28D9?style=flat) ![AI Agents](https://img.shields.io/badge/Multi--Agent_Systems-6D28D9?style=flat) ![Vector Databases](https://img.shields.io/badge/Vector_Databases-6D28D9?style=flat) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![Generative AI](https://img.shields.io/badge/Generative_AI-6D28D9?style=flat) ![Meta Llama](https://img.shields.io/badge/Meta_Llama-0467DF?style=flat&logo=meta&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-6D28D9?style=flat)
+![LLMs](https://img.shields.io/badge/Large_Language_Models-6D28D9?style=flat) ![AI Agents](https://img.shields.io/badge/AI_Agents-6D28D9?style=flat) ![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?style=flat&logo=anthropic&logoColor=white) ![RAG](https://img.shields.io/badge/Enterprise_RAG-6D28D9?style=flat) ![MCP](https://img.shields.io/badge/Model_Context_Protocol-6D28D9?style=flat) ![AI Agents](https://img.shields.io/badge/Multi--Agent_Systems-6D28D9?style=flat) ![Vector Databases](https://img.shields.io/badge/Vector_Databases-6D28D9?style=flat) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![Generative AI](https://img.shields.io/badge/Generative_AI-6D28D9?style=flat) ![Meta Llama](https://img.shields.io/badge/Meta_Llama-0467DF?style=flat&logo=meta&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-6D28D9?style=flat) ![Predictive Analytics](https://img.shields.io/badge/Predictive_Analytics-6D28D9?style=flat) ![Intelligent Document Processing](https://img.shields.io/badge/Intelligent_Document_Processing-6D28D9?style=flat) ![Semantic Search](https://img.shields.io/badge/Semantic_Search-6D28D9?style=flat)
 
 ### Cloud & DevOps
 
@@ -40,7 +42,7 @@ I enjoy turning complex integration problems into maintainable systems and shari
 
 ### Databases
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![DynamoDB](https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=flat) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white) ![Azure Cosmos DB](https://img.shields.io/badge/Azure_Cosmos_DB-0078D4?style=flat)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![DynamoDB](https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=flat) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white) ![Azure Cosmos DB](https://img.shields.io/badge/Azure_Cosmos_DB-0078D4?style=flat) ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat)
 
 ### Integrations & Protocols
 
@@ -54,6 +56,7 @@ I enjoy turning complex integration problems into maintainable systems and shari
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| **PureLogics AI Chatbot** | Internal and client knowledge assistant with document upload, indexing, semantic search, and context-grounded conversational answers. | Enterprise RAG, document intelligence, semantic search |
 | [WebShield AI](https://github.com/faizanrauf6/webshield-ai-fraud-detection) | Explainable website-risk analysis with a Python ML engine, documented offline temporal evaluation on 36,910 URLs, persistent scans, and threat reports. | Next.js, NestJS, Python, PostgreSQL, Redis |
 | [LinkedIn Job Agent](https://github.com/faizanrauf6/linkedin-job-agent) | Local job discovery, CV matching, reviewed applications, and persistent application tracking. | Python, browser automation |
 | [Node.js API Starter](https://github.com/faizanrauf6/nodejs-boilerplate) | A backend starter with structured routes, controllers, services, validation, and Swagger documentation. | Node.js, Express, JavaScript |
@@ -76,4 +79,4 @@ More professional projects and case studies are on my [portfolio](https://resume
 
 ## Let's Connect
 
-Interested in solution architecture, AI-powered products, or cloud systems? Reach me on [LinkedIn](https://www.linkedin.com/in/m-faizan-rauf) or at [faizanrauf6@gmail.com](mailto:faizanrauf6@gmail.com).
+Interested in forward deployed engineering, enterprise AI, solution architecture, or cloud solutions? Reach me on [LinkedIn](https://www.linkedin.com/in/m-faizan-rauf) or at [faizanrauf6@gmail.com](mailto:faizanrauf6@gmail.com).
